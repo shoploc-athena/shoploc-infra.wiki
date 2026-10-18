@@ -18,7 +18,6 @@ flowchart LR
 | `store-service` | Catalogue API (Spring Boot) | `8080` |
 | `db` | PostgreSQL database | not exposed to your computer |
 
-If you published the database port in `docker-compose.yml`, add it to this table.
 
 ## Prerequisites
 
